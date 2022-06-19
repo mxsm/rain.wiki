@@ -1,1 +1,1 @@
-Welcome to the rain wiki!
+rain id生成器是一个分布式id生成系统，简单易用、高性能、高可用
